@@ -1,0 +1,6 @@
+@AnywareTaskManagement.API_HostAddress = http://localhost:5004
+
+GET {{AnywareTaskManagement.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
